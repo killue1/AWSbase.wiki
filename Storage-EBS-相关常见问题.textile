@@ -3,7 +3,10 @@ I/O取决于卷的大小，如果小于1TB会在高IO的程序消耗完配额后
 特别是root分区里面，就特别容易出现相关状况。
 
 
-1) pvs 2) vgs 3) lvs
+1) pvs -v 2) vgs 3) lvs
+
+
+
 vsa8698339:~ # pvs
   Couldn't find device with uuid 4cCF1y-7Xwh-UNii-RHf9-52iN-JtWl-5tLrqj.
   PV             VG             Fmt  Attr PSize   PFree
