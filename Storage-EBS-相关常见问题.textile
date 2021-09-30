@@ -31,3 +31,11 @@ vsa8698339:~ # pvs
   var          systemVG       -wi-ao----   8.00g
   lv_hana_data vg_1_lvm050034 -wi-----p- 675.00g
   lv_hana_log  vg_2_lvm050033 -wi-ao---- 600.00g
+
+
+
+lsblk /dev/nvme1n1 -f --ascii --output SERIAL
+SERIAL
+vol085e348e66d940a1b
+
+curl -s http://169.254.169.254/latest/meta-data/instance-id
